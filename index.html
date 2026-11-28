@@ -6,15 +6,15 @@
 <title>Couples_Links | اطلب Website من هنا</title>
 <style>
   :root {
-    --bg-1: #0b0d14;
-    --bg-2: #171324;
-    --card: rgba(24, 24, 38, 0.8);
-    --line: rgba(255, 255, 255, 0.12);
-    --ink: #f8fafc;
-    --muted: #b8bfd4;
+    --bg-1: #140810;
+    --bg-2: #240c1a;
+    --card: rgba(34, 15, 28, 0.76);
+    --line: rgba(255, 196, 214, 0.16);
+    --ink: #fff7fa;
+    --muted: #e2b8c7;
     --rose: #fb7185;
-    --gold: #fbbf24;
-    --violet: #a78bfa;
+    --pink: #f472b6;
+    --gold: #fcd34d;
   }
   * { box-sizing: border-box; }
   body {
@@ -23,9 +23,9 @@
     font-family: system-ui, -apple-system, "Segoe UI", Tahoma, Arial, sans-serif;
     color: var(--ink);
     background:
-      radial-gradient(circle at 15% 20%, rgba(251, 113, 133, 0.22), transparent 42%),
-      radial-gradient(circle at 85% 25%, rgba(167, 139, 250, 0.22), transparent 45%),
-      radial-gradient(circle at 50% 90%, rgba(251, 191, 36, 0.14), transparent 50%),
+      radial-gradient(circle at 18% 20%, rgba(244, 114, 182, 0.25), transparent 44%),
+      radial-gradient(circle at 82% 24%, rgba(251, 113, 133, 0.24), transparent 46%),
+      radial-gradient(circle at 50% 88%, rgba(252, 211, 77, 0.16), transparent 52%),
       linear-gradient(155deg, var(--bg-1) 0%, var(--bg-2) 100%);
     display: flex;
     align-items: center;
@@ -36,43 +36,43 @@
   .orb {
     position: fixed;
     border-radius: 50%;
-    filter: blur(70px);
+    filter: blur(75px);
     pointer-events: none;
     z-index: 0;
-    animation: floatOrb 9s ease-in-out infinite alternate;
+    animation: floatOrb 8s ease-in-out infinite alternate;
   }
   .orb-1 {
-    width: 240px;
-    height: 240px;
-    background: rgba(251, 113, 133, 0.18);
-    top: -50px;
-    right: -40px;
+    width: 260px;
+    height: 260px;
+    background: rgba(244, 114, 182, 0.22);
+    top: -60px;
+    right: -45px;
   }
   .orb-2 {
-    width: 280px;
-    height: 280px;
-    background: rgba(167, 139, 250, 0.18);
-    bottom: -70px;
-    left: -50px;
-    animation-delay: 2s;
+    width: 300px;
+    height: 300px;
+    background: rgba(251, 113, 133, 0.2);
+    bottom: -75px;
+    left: -55px;
+    animation-delay: 2.2s;
   }
   @keyframes floatOrb {
     from { transform: translateY(0px) scale(1); }
-    to { transform: translateY(18px) scale(1.06); }
+    to { transform: translateY(20px) scale(1.08); }
   }
 
   .card {
     position: relative;
     z-index: 1;
     width: 100%;
-    max-width: 520px;
+    max-width: 500px;
     background: var(--card);
     backdrop-filter: blur(18px);
     -webkit-backdrop-filter: blur(18px);
     border: 1px solid var(--line);
     border-radius: 28px;
-    padding: 30px 22px 26px;
-    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    padding: 32px 24px 28px;
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5), inset 0 1px 0 rgba(255, 255, 255, 0.1);
     text-align: center;
   }
   .pill {
@@ -81,102 +81,74 @@
     gap: 7px;
     padding: 6px 14px;
     border-radius: 999px;
-    background: rgba(251, 113, 133, 0.14);
-    border: 1px solid rgba(251, 113, 133, 0.32);
-    color: #fda4af;
+    background: rgba(244, 114, 182, 0.16);
+    border: 1px solid rgba(251, 113, 133, 0.35);
+    color: #fbcfe8;
     font-size: 0.8rem;
     font-weight: 700;
-    margin-bottom: 14px;
+    margin-bottom: 16px;
   }
   .brand-mark {
-    width: 74px;
-    height: 74px;
-    margin: 0 auto 12px;
-    border-radius: 22px;
-    background: linear-gradient(135deg, rgba(251, 113, 133, 0.25), rgba(167, 139, 250, 0.25));
-    border: 1px solid rgba(255, 255, 255, 0.18);
+    width: 82px;
+    height: 82px;
+    margin: 0 auto 14px;
+    border-radius: 26px;
+    background: linear-gradient(135deg, rgba(244, 114, 182, 0.28), rgba(251, 113, 133, 0.22));
+    border: 1px solid rgba(255, 196, 214, 0.25);
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 12px 28px rgba(251, 113, 133, 0.18);
+    box-shadow: 0 12px 30px rgba(251, 113, 133, 0.25);
+    animation: glowPulse 1.6s ease-in-out infinite;
   }
   .brand-mark svg {
-    width: 36px;
-    height: 36px;
-    color: var(--gold);
+    width: 42px;
+    height: 42px;
+    color: #ff758f;
+    fill: rgba(255, 117, 143, 0.28);
+    animation: heartBeat 1.6s ease-in-out infinite;
+    transform-origin: center;
   }
+  @keyframes heartBeat {
+    0%, 100% { transform: scale(1); }
+    14% { transform: scale(1.22); }
+    28% { transform: scale(0.98); }
+    42% { transform: scale(1.16); }
+    70% { transform: scale(1); }
+  }
+  @keyframes glowPulse {
+    0%, 100% { box-shadow: 0 12px 28px rgba(251, 113, 133, 0.22); }
+    14% { box-shadow: 0 14px 38px rgba(251, 113, 133, 0.48); }
+    42% { box-shadow: 0 14px 34px rgba(244, 114, 182, 0.38); }
+  }
+
   h1.brand-title {
     margin: 0;
-    font-size: 1.95rem;
+    font-size: 2rem;
     font-weight: 900;
     letter-spacing: 0.4px;
     direction: ltr;
-    background: linear-gradient(90deg, #ffffff 0%, #fda4af 48%, #fde68a 100%);
+    background: linear-gradient(90deg, #fff1f2 0%, #fda4af 48%, #fde68a 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
   }
   .subtitle {
-    margin: 8px 0 10px;
-    font-size: 1.15rem;
+    margin: 10px 0 22px;
+    font-size: 1.18rem;
     font-weight: 800;
     color: var(--ink);
   }
   .desc {
-    margin: 0 auto 20px;
-    max-width: 400px;
-    font-size: 0.88rem;
+    margin: -12px auto 22px;
+    max-width: 390px;
+    font-size: 0.9rem;
     color: var(--muted);
     line-height: 1.65;
   }
-
-  .order-box {
-    text-align: right;
-    background: rgba(255, 255, 255, 0.035);
-    border: 1px solid rgba(255, 255, 255, 0.09);
-    border-radius: 20px;
-    padding: 16px 14px;
-    margin-bottom: 14px;
-  }
-  .order-title {
-    font-size: 0.88rem;
-    font-weight: 800;
-    color: #fde68a;
-    margin-bottom: 12px;
-  }
-  .field {
-    margin-bottom: 11px;
-  }
-  .field label {
-    display: block;
-    font-size: 0.8rem;
-    font-weight: 700;
-    color: var(--muted);
-    margin-bottom: 5px;
-  }
-  .field input, .field select, .field textarea {
-    width: 100%;
-    padding: 10px 12px;
-    border-radius: 12px;
-    border: 1px solid rgba(255, 255, 255, 0.14);
-    background: rgba(11, 13, 20, 0.65);
-    color: var(--ink);
-    font-family: inherit;
-    font-size: 0.9rem;
-  }
-  .field input:focus, .field select:focus, .field textarea:focus {
-    outline: none;
-    border-color: var(--gold);
-    box-shadow: 0 0 0 3px rgba(251, 191, 36, 0.14);
-  }
-  .field textarea {
-    min-height: 70px;
-    resize: vertical;
-  }
-
   .cta-group {
     display: flex;
     flex-direction: column;
-    gap: 10px;
+    gap: 11px;
   }
   .btn-telegram {
     display: flex;
@@ -184,48 +156,45 @@
     justify-content: center;
     gap: 10px;
     width: 100%;
-    padding: 14px 18px;
+    padding: 15px 20px;
     border-radius: 16px;
     text-decoration: none;
-    color: #0b0d14;
-    font-family: inherit;
+    color: #1a0912;
     font-weight: 900;
-    font-size: 1rem;
-    border: 0;
-    cursor: pointer;
-    background: linear-gradient(135deg, #fde68a 0%, #fbbf24 50%, #fb7185 100%);
-    box-shadow: 0 12px 26px rgba(251, 191, 36, 0.24);
+    font-size: 1.02rem;
+    background: linear-gradient(135deg, #fde68a 0%, #fda4af 52%, #fb7185 100%);
+    box-shadow: 0 12px 26px rgba(251, 113, 133, 0.28);
     transition: transform 0.15s ease, box-shadow 0.2s ease;
   }
   .btn-telegram:hover {
     transform: translateY(-2px);
-    box-shadow: 0 16px 32px rgba(251, 191, 36, 0.34);
+    box-shadow: 0 16px 32px rgba(251, 113, 133, 0.4);
   }
   .btn-telegram:active {
     transform: scale(0.98);
   }
   .btn-copy {
     width: 100%;
-    padding: 11px 16px;
+    padding: 12px 16px;
     border-radius: 15px;
     border: 1px solid var(--line);
     background: rgba(255, 255, 255, 0.05);
     color: var(--ink);
     font-family: inherit;
-    font-size: 0.88rem;
+    font-size: 0.9rem;
     font-weight: 700;
     cursor: pointer;
     transition: background 0.15s ease;
   }
   .btn-copy:hover {
-    background: rgba(255, 255, 255, 0.1);
+    background: rgba(255, 255, 255, 0.11);
   }
   .link-preview {
-    margin-top: 14px;
+    margin-top: 16px;
     padding: 10px 12px;
     border-radius: 13px;
-    background: rgba(0, 0, 0, 0.28);
-    border: 1px solid rgba(255, 255, 255, 0.08);
+    background: rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 196, 214, 0.12);
     font-size: 0.84rem;
     color: var(--muted);
     direction: ltr;
@@ -235,13 +204,13 @@
     display: grid;
     grid-template-columns: repeat(3, 1fr);
     gap: 8px;
-    margin-top: 18px;
-    padding-top: 16px;
+    margin-top: 20px;
+    padding-top: 18px;
     border-top: 1px solid var(--line);
   }
   .feat {
     background: rgba(255, 255, 255, 0.04);
-    border: 1px solid rgba(255, 255, 255, 0.07);
+    border: 1px solid rgba(255, 196, 214, 0.1);
     border-radius: 14px;
     padding: 10px 6px;
     font-size: 0.78rem;
@@ -259,8 +228,8 @@
     bottom: 20px;
     left: 50%;
     transform: translateX(-50%);
-    background: #fef3c7;
-    color: #111827;
+    background: #ffe4e6;
+    color: #1f0914;
     font-weight: 800;
     padding: 10px 18px;
     border-radius: 999px;
@@ -272,6 +241,10 @@
   }
   .toast.show { opacity: 1; }
 </style>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23240c1a'/%3E%3Cpath d='M32 50S12 37.5 12 24.5C12 18.5 16.8 14 22.5 14c3.6 0 7 1.8 9.5 4.8C34.5 15.8 37.9 14 41.5 14 47.2 14 52 18.5 52 24.5 52 37.5 32 50 32 50z' fill='%23fb7185' stroke='%23fde68a' stroke-width='2.5'/%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23240c1a'/%3E%3Cpath d='M32 50S12 37.5 12 24.5C12 18.5 16.8 14 22.5 14c3.6 0 7 1.8 9.5 4.8C34.5 15.8 37.9 14 41.5 14 47.2 14 52 18.5 52 24.5 52 37.5 32 50 32 50z' fill='%23fb7185' stroke='%23fde68a' stroke-width='2.5'/%3E%3C/svg%3E" />
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23240c1a'/%3E%3Cpath d='M32 50S12 37.5 12 24.5C12 18.5 16.8 14 22.5 14c3.6 0 7 1.8 9.5 4.8C34.5 15.8 37.9 14 41.5 14 47.2 14 52 18.5 52 24.5 52 37.5 32 50 32 50z' fill='%23fb7185' stroke='%23fde68a' stroke-width='2.5'/%3E%3C/svg%3E" />
+<link rel="apple-touch-icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23240c1a'/%3E%3Cpath d='M32 50S12 37.5 12 24.5C12 18.5 16.8 14 22.5 14c3.6 0 7 1.8 9.5 4.8C34.5 15.8 37.9 14 41.5 14 47.2 14 52 18.5 52 24.5 52 37.5 32 50 32 50z' fill='%23fb7185' stroke='%23fde68a' stroke-width='2.5'/%3E%3C/svg%3E" />
 </head>
 <body>
   <div class="orb orb-1"></div>
@@ -289,40 +262,16 @@
     <h1 class="brand-title">Couples_Links</h1>
     <div class="subtitle">اطلب Website من هنا</div>
     <p class="desc">
-      اختر نوع الصفحة واكتب تفاصيلك البسيطة، ثم اضغط للانتقال إلى التليجرام وإرسال طلبك بسهولة.
+      صفحة مخصصة لتصميم مواقع وهدايا إلكترونية مميزة حسب ذوقك. اضغط بالأسفل للتواصل مباشرة عبر التليجرام.
     </p>
 
-    <div class="order-box">
-      <div class="order-title">تجهيز طلب سريع</div>
-
-      <div class="field">
-        <label for="siteType">نوع الموقع</label>
-        <select id="siteType">
-          <option value="هدية إلكترونية خاصة">هدية إلكترونية خاصة</option>
-          <option value="مناسبة أو ذكرى مميزة">مناسبة أو ذكرى مميزة</option>
-          <option value="صفحة شخصية / بورتفوليو">صفحة شخصية / بورتفوليو</option>
-          <option value="فكرة أو تصميم مخصص">فكرة أو تصميم مخصص</option>
-        </select>
-      </div>
-
-      <div class="field">
-        <label for="clientName">الاسم (اختياري)</label>
-        <input type="text" id="clientName" placeholder="اكتب اسمك هنا" />
-      </div>
-
-      <div class="field" style="margin-bottom:0;">
-        <label for="clientNote">تفاصيل أو ملاحظات (اختياري)</label>
-        <textarea id="clientNote" placeholder="اكتب فكرتك، الأسماء، الألوان المفضلة، أو أي تفاصيل تحبها..."></textarea>
-      </div>
-    </div>
-
     <div class="cta-group">
-      <button class="btn-telegram" id="sendOrderBtn" type="button">
+      <a class="btn-telegram" href="https://t.me/Couples_Links" target="_blank" rel="noopener noreferrer">
         <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor">
           <path d="M21.94 3.31a1.5 1.5 0 0 0-1.6-.24L2.86 10.18a1.5 1.5 0 0 0 .12 2.84l4.14 1.32 1.56 5.1a1.5 1.5 0 0 0 2.57.58l2.35-2.56 4.46 3.27a1.5 1.5 0 0 0 2.38-.9l2.9-14.5a1.5 1.5 0 0 0-1-1.67ZM9.1 13.7l9.4-6.4-7.55 7.95-.3 3.1-1.55-4.65Z" />
         </svg>
-        <span>إرسال الطلب عبر تليجرام</span>
-      </button>
+        <span>تواصل واطلب عبر تليجرام</span>
+      </a>
 
       <button class="btn-copy" id="copyLinkBtn" type="button">نسخ رابط التليجرام</button>
     </div>
@@ -340,44 +289,17 @@
 
   <script>
     const tgUrl = "https://t.me/Couples_Links";
-    const siteTypeEl = document.getElementById("siteType");
-    const clientNameEl = document.getElementById("clientName");
-    const clientNoteEl = document.getElementById("clientNote");
-    const sendOrderBtn = document.getElementById("sendOrderBtn");
-    const copyLinkBtn = document.getElementById("copyLinkBtn");
+    const copyBtn = document.getElementById("copyLinkBtn");
     const toast = document.getElementById("toast");
 
     function showToast(msg) {
       toast.textContent = msg;
       toast.classList.add("show");
       clearTimeout(showToast._t);
-      showToast._t = setTimeout(() => toast.classList.remove("show"), 2400);
+      showToast._t = setTimeout(() => toast.classList.remove("show"), 2000);
     }
 
-    function buildOrderMessage() {
-      const type = siteTypeEl.value;
-      const name = clientNameEl.value.trim();
-      const note = clientNoteEl.value.trim();
-      return [
-        "✨ طلب Website جديد من Couples_Links",
-        `📌 النوع: ${type}`,
-        name ? `👤 الاسم: ${name}` : "",
-        note ? `📝 التفاصيل: ${note}` : ""
-      ].filter(Boolean).join("\n");
-    }
-
-    sendOrderBtn.addEventListener("click", async () => {
-      const msg = buildOrderMessage();
-      try {
-        await navigator.clipboard.writeText(msg);
-        showToast("تم نسخ نص الطلب، الصقه في تليجرام");
-      } catch {
-        showToast("جاري فتح تليجرام...");
-      }
-      window.open(tgUrl, "_blank", "noopener,noreferrer");
-    });
-
-    copyLinkBtn.addEventListener("click", async () => {
+    copyBtn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText(tgUrl);
         showToast("تم نسخ رابط التليجرام");
